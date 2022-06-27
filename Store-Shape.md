@@ -1,3 +1,4 @@
+```js
 store = {
     seeesion: {}
     images: {
@@ -25,3 +26,4 @@ store = {
     }
     allImages: [shows all images that user uploaded]
 }
+```
